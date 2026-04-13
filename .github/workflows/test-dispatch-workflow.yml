@@ -1,0 +1,12 @@
+name: Dummy Dispatchable Workflow
+
+# This trigger allows you to run the workflow manually
+on:
+  workflow_dispatch:
+
+jobs:
+  do-nothing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Acknowledge execution
+        run: echo "I am doing absolutely nothing."
